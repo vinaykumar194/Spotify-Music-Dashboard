@@ -95,11 +95,11 @@ The dashboard is fully interactive using Excel Slicers and Pivot Tables.
 
 ### Dashboard
 
-![Dashboard](Images/Dashboard.png)
+![Dashboard](dashboard(2).png)
 
 ### Artist
 
-![Artist](Images/Artist.png)
+![Artist](artist.png)
 
 ### Popularity
 
