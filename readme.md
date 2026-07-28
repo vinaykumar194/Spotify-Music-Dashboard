@@ -126,16 +126,13 @@ Spotify-Music-Dashboard/
 │
 ├── Spotify_Music_Dashboard.xlsx
 ├── spotify_music_dataset.csv
-├── README.md
-├── LICENSE
-│
-└── Images/
-    ├── Dashboard.png
-    ├── Artist.png
-    ├── Popularity.png
-    ├── Album.png
-    ├── Genre.png
-    └── About.png
+├── Dashboard.png
+├── Artist.png
+├── Popularity.png
+├── Album.png
+├── Genre.png
+├── About.png
+└── README.md
 ```
 
 ---
