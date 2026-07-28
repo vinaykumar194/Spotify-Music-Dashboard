@@ -1,0 +1,301 @@
+Song_ID,Song_Name,Artist_Name,Album_Name,Genre,Language,Release_Year,Duration_Min,Streams,Popularity,Playlist_Count,Record_Label
+S0001,Kesariya,Arijit Singh,Brahmastra,Romantic,Hindi,2022,3.63,1008851972,84,3406,Sony Music
+S0002,Srivalli,Sid Sriram,Pushpa: The Rise,Telugu,Telugu,2021,4.63,773907960,81,10800,Aditya Music
+S0003,Oo Antava,Indravathi Chauhan,Pushpa: The Rise,Dance,Telugu,2021,4.71,599315687,94,5157,Aditya Music
+S0004,Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Romantic,Telugu,2020,4.42,337723035,86,7000,Aditya Music
+S0005,Butta Bomma,Armaan Malik,Ala Vaikunthapurramuloo,Pop,Telugu,2020,3.26,1251508630,96,6007,Aditya Music
+S0006,Inkem Inkem,Sid Sriram,Geetha Govindam,Romantic,Telugu,2018,4.1,1079736406,86,11385,Aditya Music
+S0007,Naatu Naatu,Rahul Sipligunj & Kaala Bhairava,RRR,Folk,Telugu,2022,4.08,1213971089,99,11676,Lahari Music
+S0008,Kalaavathi,Sid Sriram,Sarkaru Vaari Paata,Melody,Telugu,2022,3.53,514339644,91,11989,Saregama
+S0009,Arabic Kuthu,Anirudh Ravichander,Beast,Pop,Tamil,2022,4.1,1184354209,90,5484,Sony Music
+S0010,Vaathi Coming,Anirudh Ravichander,Master,Pop,Tamil,2021,4.03,768934433,97,11565,Sony Music
+S0011,Rowdy Baby,Dhanush & Dhee,Maari 2,Pop,Tamil,2018,4.0,338197166,96,9631,Wunderbar
+S0012,Tum Hi Ho,Arijit Singh,Aashiqui 2,Romantic,Hindi,2013,4.06,659369740,83,5163,T-Series
+S0013,Apna Bana Le,Arijit Singh,Bhediya,Romantic,Hindi,2022,3.71,1043288418,82,4697,Zee Music
+S0014,Ranjha,B Praak,Shershaah,Romantic,Hindi,2021,4.26,160459018,78,9183,Sony Music
+S0015,Chaleya,Arijit Singh,Jawan,Romantic,Hindi,2023,3.81,1346488812,83,7377,T-Series
+S0016,Hukum,Anirudh Ravichander,Jailer,Mass,Tamil,2023,4.46,995478939,99,3028,Sun Pictures
+S0017,Kurchi Madathapetti,Sri Krishna,Guntur Kaaram,Mass,Telugu,2024,4.12,994237222,97,3685,Aditya Music
+S0018,Fear Song,Anirudh Ravichander,Devara,Mass,Telugu,2024,4.77,253863888,97,1000,T-Series
+S0019,Sooseki,Shreya Ghoshal,Pushpa 2,Romantic,Telugu,2024,3.56,125235012,91,9039,Aditya Music
+S0020,Daavudi,Nakash Aziz,Devara,Dance,Telugu,2024,4.0,596838888,100,7112,T-Series
+S0021,Kesariya,Arijit Singh,Brahmastra,Romantic,Hindi,2022,3.42,122149768,83,9908,Sony Music
+S0022,Srivalli,Sid Sriram,Pushpa: The Rise,Telugu,Telugu,2021,3.43,288356072,91,8339,Aditya Music
+S0023,Oo Antava,Indravathi Chauhan,Pushpa: The Rise,Dance,Telugu,2021,3.8,1160663269,94,11670,Aditya Music
+S0024,Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Romantic,Telugu,2020,4.4,985407618,99,8543,Aditya Music
+S0025,Butta Bomma,Armaan Malik,Ala Vaikunthapurramuloo,Pop,Telugu,2020,3.82,1197932456,77,10263,Aditya Music
+S0026,Inkem Inkem,Sid Sriram,Geetha Govindam,Romantic,Telugu,2018,3.2,255662271,88,8279,Aditya Music
+S0027,Naatu Naatu,Rahul Sipligunj & Kaala Bhairava,RRR,Folk,Telugu,2022,3.85,270478313,94,5853,Lahari Music
+S0028,Kalaavathi,Sid Sriram,Sarkaru Vaari Paata,Melody,Telugu,2022,3.45,996286026,87,1727,Saregama
+S0029,Arabic Kuthu,Anirudh Ravichander,Beast,Pop,Tamil,2022,3.81,1302401629,84,10442,Sony Music
+S0030,Vaathi Coming,Anirudh Ravichander,Master,Pop,Tamil,2021,4.54,734199097,83,5018,Sony Music
+S0031,Rowdy Baby,Dhanush & Dhee,Maari 2,Pop,Tamil,2018,4.74,1384848967,81,7216,Wunderbar
+S0032,Tum Hi Ho,Arijit Singh,Aashiqui 2,Romantic,Hindi,2013,3.75,1313036262,81,4388,T-Series
+S0033,Apna Bana Le,Arijit Singh,Bhediya,Romantic,Hindi,2022,3.45,463460551,96,1265,Zee Music
+S0034,Ranjha,B Praak,Shershaah,Romantic,Hindi,2021,3.38,659366335,88,6574,Sony Music
+S0035,Chaleya,Arijit Singh,Jawan,Romantic,Hindi,2023,3.46,320754140,77,8762,T-Series
+S0036,Hukum,Anirudh Ravichander,Jailer,Mass,Tamil,2023,4.19,1423011845,87,5339,Sun Pictures
+S0037,Kurchi Madathapetti,Sri Krishna,Guntur Kaaram,Mass,Telugu,2024,3.73,513491267,79,1936,Aditya Music
+S0038,Fear Song,Anirudh Ravichander,Devara,Mass,Telugu,2024,4.02,857359886,96,2087,T-Series
+S0039,Sooseki,Shreya Ghoshal,Pushpa 2,Romantic,Telugu,2024,3.73,734874037,78,2268,Aditya Music
+S0040,Daavudi,Nakash Aziz,Devara,Dance,Telugu,2024,3.66,1401156478,78,4816,T-Series
+S0041,Kesariya,Arijit Singh,Brahmastra,Romantic,Hindi,2022,3.83,1468789564,100,3739,Sony Music
+S0042,Srivalli,Sid Sriram,Pushpa: The Rise,Telugu,Telugu,2021,4.62,1434922155,80,10890,Aditya Music
+S0043,Oo Antava,Indravathi Chauhan,Pushpa: The Rise,Dance,Telugu,2021,3.57,230675523,79,8283,Aditya Music
+S0044,Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Romantic,Telugu,2020,4.09,712014114,89,10852,Aditya Music
+S0045,Butta Bomma,Armaan Malik,Ala Vaikunthapurramuloo,Pop,Telugu,2020,3.45,404216281,95,7605,Aditya Music
+S0046,Inkem Inkem,Sid Sriram,Geetha Govindam,Romantic,Telugu,2018,3.27,647389162,78,1502,Aditya Music
+S0047,Naatu Naatu,Rahul Sipligunj & Kaala Bhairava,RRR,Folk,Telugu,2022,4.71,1006683942,94,1560,Lahari Music
+S0048,Kalaavathi,Sid Sriram,Sarkaru Vaari Paata,Melody,Telugu,2022,4.59,1361196060,77,6087,Saregama
+S0049,Arabic Kuthu,Anirudh Ravichander,Beast,Pop,Tamil,2022,4.23,208974174,93,10795,Sony Music
+S0050,Vaathi Coming,Anirudh Ravichander,Master,Pop,Tamil,2021,3.39,219121437,76,8153,Sony Music
+S0051,Rowdy Baby,Dhanush & Dhee,Maari 2,Pop,Tamil,2018,3.53,1232577755,94,1018,Wunderbar
+S0052,Tum Hi Ho,Arijit Singh,Aashiqui 2,Romantic,Hindi,2013,4.35,876117812,84,7296,T-Series
+S0053,Apna Bana Le,Arijit Singh,Bhediya,Romantic,Hindi,2022,3.51,708638244,94,7011,Zee Music
+S0054,Ranjha,B Praak,Shershaah,Romantic,Hindi,2021,4.02,1329745821,98,9558,Sony Music
+S0055,Chaleya,Arijit Singh,Jawan,Romantic,Hindi,2023,4.12,1070394502,81,5894,T-Series
+S0056,Hukum,Anirudh Ravichander,Jailer,Mass,Tamil,2023,4.45,641225733,86,10289,Sun Pictures
+S0057,Kurchi Madathapetti,Sri Krishna,Guntur Kaaram,Mass,Telugu,2024,4.43,1122646340,91,5723,Aditya Music
+S0058,Fear Song,Anirudh Ravichander,Devara,Mass,Telugu,2024,4.34,1437860698,75,7118,T-Series
+S0059,Sooseki,Shreya Ghoshal,Pushpa 2,Romantic,Telugu,2024,4.38,218431803,87,9560,Aditya Music
+S0060,Daavudi,Nakash Aziz,Devara,Dance,Telugu,2024,4.75,485224990,78,11666,T-Series
+S0061,Kesariya,Arijit Singh,Brahmastra,Romantic,Hindi,2022,3.54,884331638,93,7261,Sony Music
+S0062,Srivalli,Sid Sriram,Pushpa: The Rise,Telugu,Telugu,2021,4.27,1084532909,78,7982,Aditya Music
+S0063,Oo Antava,Indravathi Chauhan,Pushpa: The Rise,Dance,Telugu,2021,4.21,510759671,92,7779,Aditya Music
+S0064,Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Romantic,Telugu,2020,3.17,1158256833,82,8272,Aditya Music
+S0065,Butta Bomma,Armaan Malik,Ala Vaikunthapurramuloo,Pop,Telugu,2020,4.65,668572993,88,5281,Aditya Music
+S0066,Inkem Inkem,Sid Sriram,Geetha Govindam,Romantic,Telugu,2018,4.58,1361133609,89,10039,Aditya Music
+S0067,Naatu Naatu,Rahul Sipligunj & Kaala Bhairava,RRR,Folk,Telugu,2022,3.51,272736012,99,2767,Lahari Music
+S0068,Kalaavathi,Sid Sriram,Sarkaru Vaari Paata,Melody,Telugu,2022,3.93,866576572,92,2682,Saregama
+S0069,Arabic Kuthu,Anirudh Ravichander,Beast,Pop,Tamil,2022,4.46,740996358,88,7153,Sony Music
+S0070,Vaathi Coming,Anirudh Ravichander,Master,Pop,Tamil,2021,3.3,1152673149,90,6507,Sony Music
+S0071,Rowdy Baby,Dhanush & Dhee,Maari 2,Pop,Tamil,2018,4.34,496729998,100,6551,Wunderbar
+S0072,Tum Hi Ho,Arijit Singh,Aashiqui 2,Romantic,Hindi,2013,3.82,853375504,97,2740,T-Series
+S0073,Apna Bana Le,Arijit Singh,Bhediya,Romantic,Hindi,2022,3.59,615472936,98,8229,Zee Music
+S0074,Ranjha,B Praak,Shershaah,Romantic,Hindi,2021,4.55,716654672,98,1073,Sony Music
+S0075,Chaleya,Arijit Singh,Jawan,Romantic,Hindi,2023,3.53,200487084,93,1366,T-Series
+S0076,Hukum,Anirudh Ravichander,Jailer,Mass,Tamil,2023,3.44,629382509,77,3048,Sun Pictures
+S0077,Kurchi Madathapetti,Sri Krishna,Guntur Kaaram,Mass,Telugu,2024,3.3,493285817,93,6303,Aditya Music
+S0078,Fear Song,Anirudh Ravichander,Devara,Mass,Telugu,2024,4.12,699180361,87,6019,T-Series
+S0079,Sooseki,Shreya Ghoshal,Pushpa 2,Romantic,Telugu,2024,3.59,426812140,84,6653,Aditya Music
+S0080,Daavudi,Nakash Aziz,Devara,Dance,Telugu,2024,4.0,69366761,82,5450,T-Series
+S0081,Kesariya,Arijit Singh,Brahmastra,Romantic,Hindi,2022,4.16,704920333,85,3687,Sony Music
+S0082,Srivalli,Sid Sriram,Pushpa: The Rise,Telugu,Telugu,2021,3.81,1262742448,98,2309,Aditya Music
+S0083,Oo Antava,Indravathi Chauhan,Pushpa: The Rise,Dance,Telugu,2021,4.42,1448448900,86,6608,Aditya Music
+S0084,Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Romantic,Telugu,2020,4.4,487830697,97,7703,Aditya Music
+S0085,Butta Bomma,Armaan Malik,Ala Vaikunthapurramuloo,Pop,Telugu,2020,3.64,442567669,90,7061,Aditya Music
+S0086,Inkem Inkem,Sid Sriram,Geetha Govindam,Romantic,Telugu,2018,4.28,1185157755,85,4525,Aditya Music
+S0087,Naatu Naatu,Rahul Sipligunj & Kaala Bhairava,RRR,Folk,Telugu,2022,3.72,629744058,95,3069,Lahari Music
+S0088,Kalaavathi,Sid Sriram,Sarkaru Vaari Paata,Melody,Telugu,2022,3.5,921145401,75,9237,Saregama
+S0089,Arabic Kuthu,Anirudh Ravichander,Beast,Pop,Tamil,2022,3.53,938021259,95,7121,Sony Music
+S0090,Vaathi Coming,Anirudh Ravichander,Master,Pop,Tamil,2021,4.56,265666042,77,5334,Sony Music
+S0091,Rowdy Baby,Dhanush & Dhee,Maari 2,Pop,Tamil,2018,4.64,1498074136,88,7689,Wunderbar
+S0092,Tum Hi Ho,Arijit Singh,Aashiqui 2,Romantic,Hindi,2013,4.37,788863125,85,10855,T-Series
+S0093,Apna Bana Le,Arijit Singh,Bhediya,Romantic,Hindi,2022,4.22,466460697,86,8219,Zee Music
+S0094,Ranjha,B Praak,Shershaah,Romantic,Hindi,2021,3.33,1189038706,86,9478,Sony Music
+S0095,Chaleya,Arijit Singh,Jawan,Romantic,Hindi,2023,4.01,767054149,93,1765,T-Series
+S0096,Hukum,Anirudh Ravichander,Jailer,Mass,Tamil,2023,3.55,239553882,82,2380,Sun Pictures
+S0097,Kurchi Madathapetti,Sri Krishna,Guntur Kaaram,Mass,Telugu,2024,3.99,862018945,97,3201,Aditya Music
+S0098,Fear Song,Anirudh Ravichander,Devara,Mass,Telugu,2024,3.15,921485668,89,5481,T-Series
+S0099,Sooseki,Shreya Ghoshal,Pushpa 2,Romantic,Telugu,2024,3.18,171186321,87,3905,Aditya Music
+S0100,Daavudi,Nakash Aziz,Devara,Dance,Telugu,2024,3.32,1207103652,85,7232,T-Series
+S0101,Kesariya,Arijit Singh,Brahmastra,Romantic,Hindi,2022,4.32,261961122,97,3821,Sony Music
+S0102,Srivalli,Sid Sriram,Pushpa: The Rise,Telugu,Telugu,2021,4.18,1137581317,79,6186,Aditya Music
+S0103,Oo Antava,Indravathi Chauhan,Pushpa: The Rise,Dance,Telugu,2021,4.04,1390422819,94,4208,Aditya Music
+S0104,Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Romantic,Telugu,2020,4.19,1390758774,97,6859,Aditya Music
+S0105,Butta Bomma,Armaan Malik,Ala Vaikunthapurramuloo,Pop,Telugu,2020,4.13,429764221,87,3227,Aditya Music
+S0106,Inkem Inkem,Sid Sriram,Geetha Govindam,Romantic,Telugu,2018,3.73,1390230081,94,5332,Aditya Music
+S0107,Naatu Naatu,Rahul Sipligunj & Kaala Bhairava,RRR,Folk,Telugu,2022,3.57,771962915,89,5605,Lahari Music
+S0108,Kalaavathi,Sid Sriram,Sarkaru Vaari Paata,Melody,Telugu,2022,3.94,867250457,90,10466,Saregama
+S0109,Arabic Kuthu,Anirudh Ravichander,Beast,Pop,Tamil,2022,4.54,1322066649,97,5447,Sony Music
+S0110,Vaathi Coming,Anirudh Ravichander,Master,Pop,Tamil,2021,3.94,1335107875,96,1949,Sony Music
+S0111,Rowdy Baby,Dhanush & Dhee,Maari 2,Pop,Tamil,2018,4.48,511931535,94,10396,Wunderbar
+S0112,Tum Hi Ho,Arijit Singh,Aashiqui 2,Romantic,Hindi,2013,3.83,102999798,77,9239,T-Series
+S0113,Apna Bana Le,Arijit Singh,Bhediya,Romantic,Hindi,2022,4.79,761691645,75,9708,Zee Music
+S0114,Ranjha,B Praak,Shershaah,Romantic,Hindi,2021,4.18,907968585,80,11248,Sony Music
+S0115,Chaleya,Arijit Singh,Jawan,Romantic,Hindi,2023,3.11,1496276729,99,5686,T-Series
+S0116,Hukum,Anirudh Ravichander,Jailer,Mass,Tamil,2023,3.69,293431448,99,3914,Sun Pictures
+S0117,Kurchi Madathapetti,Sri Krishna,Guntur Kaaram,Mass,Telugu,2024,3.96,227605725,87,6693,Aditya Music
+S0118,Fear Song,Anirudh Ravichander,Devara,Mass,Telugu,2024,3.74,704882303,86,3376,T-Series
+S0119,Sooseki,Shreya Ghoshal,Pushpa 2,Romantic,Telugu,2024,4.34,480224564,95,9564,Aditya Music
+S0120,Daavudi,Nakash Aziz,Devara,Dance,Telugu,2024,4.34,840404385,85,5226,T-Series
+S0121,Kesariya,Arijit Singh,Brahmastra,Romantic,Hindi,2022,3.82,118958172,95,9392,Sony Music
+S0122,Srivalli,Sid Sriram,Pushpa: The Rise,Telugu,Telugu,2021,3.86,1370322979,97,1608,Aditya Music
+S0123,Oo Antava,Indravathi Chauhan,Pushpa: The Rise,Dance,Telugu,2021,3.63,768470125,77,10286,Aditya Music
+S0124,Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Romantic,Telugu,2020,4.65,865071516,89,6840,Aditya Music
+S0125,Butta Bomma,Armaan Malik,Ala Vaikunthapurramuloo,Pop,Telugu,2020,3.32,922996875,84,7082,Aditya Music
+S0126,Inkem Inkem,Sid Sriram,Geetha Govindam,Romantic,Telugu,2018,3.68,880005236,91,3216,Aditya Music
+S0127,Naatu Naatu,Rahul Sipligunj & Kaala Bhairava,RRR,Folk,Telugu,2022,3.9,1391221968,91,7283,Lahari Music
+S0128,Kalaavathi,Sid Sriram,Sarkaru Vaari Paata,Melody,Telugu,2022,4.2,758176526,86,4566,Saregama
+S0129,Arabic Kuthu,Anirudh Ravichander,Beast,Pop,Tamil,2022,4.7,879621566,83,1358,Sony Music
+S0130,Vaathi Coming,Anirudh Ravichander,Master,Pop,Tamil,2021,4.77,1143318780,85,9253,Sony Music
+S0131,Rowdy Baby,Dhanush & Dhee,Maari 2,Pop,Tamil,2018,4.04,1206288194,79,8614,Wunderbar
+S0132,Tum Hi Ho,Arijit Singh,Aashiqui 2,Romantic,Hindi,2013,4.14,512694865,85,5205,T-Series
+S0133,Apna Bana Le,Arijit Singh,Bhediya,Romantic,Hindi,2022,4.38,699653393,87,2172,Zee Music
+S0134,Ranjha,B Praak,Shershaah,Romantic,Hindi,2021,3.94,1033425553,87,1095,Sony Music
+S0135,Chaleya,Arijit Singh,Jawan,Romantic,Hindi,2023,3.95,1257338708,95,1246,T-Series
+S0136,Hukum,Anirudh Ravichander,Jailer,Mass,Tamil,2023,3.91,939898258,86,9043,Sun Pictures
+S0137,Kurchi Madathapetti,Sri Krishna,Guntur Kaaram,Mass,Telugu,2024,3.14,275177922,78,5457,Aditya Music
+S0138,Fear Song,Anirudh Ravichander,Devara,Mass,Telugu,2024,3.22,490711155,84,5627,T-Series
+S0139,Sooseki,Shreya Ghoshal,Pushpa 2,Romantic,Telugu,2024,3.95,622813067,78,8956,Aditya Music
+S0140,Daavudi,Nakash Aziz,Devara,Dance,Telugu,2024,4.33,150596997,81,4165,T-Series
+S0141,Kesariya,Arijit Singh,Brahmastra,Romantic,Hindi,2022,4.36,1364469422,89,8310,Sony Music
+S0142,Srivalli,Sid Sriram,Pushpa: The Rise,Telugu,Telugu,2021,3.34,285191281,78,1475,Aditya Music
+S0143,Oo Antava,Indravathi Chauhan,Pushpa: The Rise,Dance,Telugu,2021,3.96,1172738108,77,6484,Aditya Music
+S0144,Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Romantic,Telugu,2020,4.2,891982096,80,8173,Aditya Music
+S0145,Butta Bomma,Armaan Malik,Ala Vaikunthapurramuloo,Pop,Telugu,2020,3.94,1090958200,81,7273,Aditya Music
+S0146,Inkem Inkem,Sid Sriram,Geetha Govindam,Romantic,Telugu,2018,3.94,549420091,80,5270,Aditya Music
+S0147,Naatu Naatu,Rahul Sipligunj & Kaala Bhairava,RRR,Folk,Telugu,2022,3.71,798942251,96,5625,Lahari Music
+S0148,Kalaavathi,Sid Sriram,Sarkaru Vaari Paata,Melody,Telugu,2022,3.81,195101089,79,1274,Saregama
+S0149,Arabic Kuthu,Anirudh Ravichander,Beast,Pop,Tamil,2022,4.75,765441738,99,10351,Sony Music
+S0150,Vaathi Coming,Anirudh Ravichander,Master,Pop,Tamil,2021,4.29,1301937876,75,3002,Sony Music
+S0151,Rowdy Baby,Dhanush & Dhee,Maari 2,Pop,Tamil,2018,3.79,409005059,80,6788,Wunderbar
+S0152,Tum Hi Ho,Arijit Singh,Aashiqui 2,Romantic,Hindi,2013,4.55,1188983329,83,10152,T-Series
+S0153,Apna Bana Le,Arijit Singh,Bhediya,Romantic,Hindi,2022,3.75,502469036,88,4358,Zee Music
+S0154,Ranjha,B Praak,Shershaah,Romantic,Hindi,2021,3.27,923082980,78,1774,Sony Music
+S0155,Chaleya,Arijit Singh,Jawan,Romantic,Hindi,2023,3.68,137972675,80,11887,T-Series
+S0156,Hukum,Anirudh Ravichander,Jailer,Mass,Tamil,2023,4.62,798971596,91,7856,Sun Pictures
+S0157,Kurchi Madathapetti,Sri Krishna,Guntur Kaaram,Mass,Telugu,2024,4.6,133809691,87,10494,Aditya Music
+S0158,Fear Song,Anirudh Ravichander,Devara,Mass,Telugu,2024,4.56,721753509,78,10610,T-Series
+S0159,Sooseki,Shreya Ghoshal,Pushpa 2,Romantic,Telugu,2024,3.17,305549248,93,10704,Aditya Music
+S0160,Daavudi,Nakash Aziz,Devara,Dance,Telugu,2024,4.33,1431337254,75,9480,T-Series
+S0161,Kesariya,Arijit Singh,Brahmastra,Romantic,Hindi,2022,3.59,298305046,90,5061,Sony Music
+S0162,Srivalli,Sid Sriram,Pushpa: The Rise,Telugu,Telugu,2021,3.64,1327959176,86,9381,Aditya Music
+S0163,Oo Antava,Indravathi Chauhan,Pushpa: The Rise,Dance,Telugu,2021,4.7,658988420,86,3294,Aditya Music
+S0164,Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Romantic,Telugu,2020,3.56,1346389989,82,5431,Aditya Music
+S0165,Butta Bomma,Armaan Malik,Ala Vaikunthapurramuloo,Pop,Telugu,2020,3.61,1153682026,79,9950,Aditya Music
+S0166,Inkem Inkem,Sid Sriram,Geetha Govindam,Romantic,Telugu,2018,4.39,1000474102,80,8314,Aditya Music
+S0167,Naatu Naatu,Rahul Sipligunj & Kaala Bhairava,RRR,Folk,Telugu,2022,4.6,99223744,97,6442,Lahari Music
+S0168,Kalaavathi,Sid Sriram,Sarkaru Vaari Paata,Melody,Telugu,2022,4.05,1207957791,90,9126,Saregama
+S0169,Arabic Kuthu,Anirudh Ravichander,Beast,Pop,Tamil,2022,4.48,857132334,99,7969,Sony Music
+S0170,Vaathi Coming,Anirudh Ravichander,Master,Pop,Tamil,2021,4.52,1258166643,79,6108,Sony Music
+S0171,Rowdy Baby,Dhanush & Dhee,Maari 2,Pop,Tamil,2018,3.34,503745730,81,9754,Wunderbar
+S0172,Tum Hi Ho,Arijit Singh,Aashiqui 2,Romantic,Hindi,2013,4.02,1423028992,83,9126,T-Series
+S0173,Apna Bana Le,Arijit Singh,Bhediya,Romantic,Hindi,2022,3.25,599572811,83,5141,Zee Music
+S0174,Ranjha,B Praak,Shershaah,Romantic,Hindi,2021,3.49,239465104,75,6964,Sony Music
+S0175,Chaleya,Arijit Singh,Jawan,Romantic,Hindi,2023,4.32,1326576900,99,7996,T-Series
+S0176,Hukum,Anirudh Ravichander,Jailer,Mass,Tamil,2023,3.55,647698147,90,2627,Sun Pictures
+S0177,Kurchi Madathapetti,Sri Krishna,Guntur Kaaram,Mass,Telugu,2024,3.64,1197683296,85,7108,Aditya Music
+S0178,Fear Song,Anirudh Ravichander,Devara,Mass,Telugu,2024,4.46,1386121548,84,1174,T-Series
+S0179,Sooseki,Shreya Ghoshal,Pushpa 2,Romantic,Telugu,2024,3.58,97786002,89,3580,Aditya Music
+S0180,Daavudi,Nakash Aziz,Devara,Dance,Telugu,2024,3.51,554929474,84,9480,T-Series
+S0181,Kesariya,Arijit Singh,Brahmastra,Romantic,Hindi,2022,4.3,156805653,77,3520,Sony Music
+S0182,Srivalli,Sid Sriram,Pushpa: The Rise,Telugu,Telugu,2021,3.91,1274109775,75,8416,Aditya Music
+S0183,Oo Antava,Indravathi Chauhan,Pushpa: The Rise,Dance,Telugu,2021,4.23,1214776704,85,2174,Aditya Music
+S0184,Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Romantic,Telugu,2020,3.13,954146535,82,7275,Aditya Music
+S0185,Butta Bomma,Armaan Malik,Ala Vaikunthapurramuloo,Pop,Telugu,2020,3.1,672092200,76,10498,Aditya Music
+S0186,Inkem Inkem,Sid Sriram,Geetha Govindam,Romantic,Telugu,2018,4.11,1068105312,100,3935,Aditya Music
+S0187,Naatu Naatu,Rahul Sipligunj & Kaala Bhairava,RRR,Folk,Telugu,2022,3.18,128354657,99,11712,Lahari Music
+S0188,Kalaavathi,Sid Sriram,Sarkaru Vaari Paata,Melody,Telugu,2022,3.23,259377024,86,5229,Saregama
+S0189,Arabic Kuthu,Anirudh Ravichander,Beast,Pop,Tamil,2022,3.11,84273812,99,3923,Sony Music
+S0190,Vaathi Coming,Anirudh Ravichander,Master,Pop,Tamil,2021,3.29,455799480,81,7638,Sony Music
+S0191,Rowdy Baby,Dhanush & Dhee,Maari 2,Pop,Tamil,2018,3.7,350786847,100,8822,Wunderbar
+S0192,Tum Hi Ho,Arijit Singh,Aashiqui 2,Romantic,Hindi,2013,3.45,1008693630,82,2153,T-Series
+S0193,Apna Bana Le,Arijit Singh,Bhediya,Romantic,Hindi,2022,4.78,844120430,88,9328,Zee Music
+S0194,Ranjha,B Praak,Shershaah,Romantic,Hindi,2021,4.2,1095148296,86,7504,Sony Music
+S0195,Chaleya,Arijit Singh,Jawan,Romantic,Hindi,2023,4.38,663245718,89,6783,T-Series
+S0196,Hukum,Anirudh Ravichander,Jailer,Mass,Tamil,2023,4.74,1161123301,76,8184,Sun Pictures
+S0197,Kurchi Madathapetti,Sri Krishna,Guntur Kaaram,Mass,Telugu,2024,3.88,855488712,93,2830,Aditya Music
+S0198,Fear Song,Anirudh Ravichander,Devara,Mass,Telugu,2024,3.26,526705051,85,2590,T-Series
+S0199,Sooseki,Shreya Ghoshal,Pushpa 2,Romantic,Telugu,2024,4.12,1113330002,78,1722,Aditya Music
+S0200,Daavudi,Nakash Aziz,Devara,Dance,Telugu,2024,3.45,811711758,81,10311,T-Series
+S0201,Kesariya,Arijit Singh,Brahmastra,Romantic,Hindi,2022,3.77,1207705874,91,5505,Sony Music
+S0202,Srivalli,Sid Sriram,Pushpa: The Rise,Telugu,Telugu,2021,3.68,507204850,92,1804,Aditya Music
+S0203,Oo Antava,Indravathi Chauhan,Pushpa: The Rise,Dance,Telugu,2021,4.09,1139380181,85,6363,Aditya Music
+S0204,Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Romantic,Telugu,2020,3.91,742990955,97,9771,Aditya Music
+S0205,Butta Bomma,Armaan Malik,Ala Vaikunthapurramuloo,Pop,Telugu,2020,3.31,1408391641,85,11825,Aditya Music
+S0206,Inkem Inkem,Sid Sriram,Geetha Govindam,Romantic,Telugu,2018,4.52,1435410617,87,3546,Aditya Music
+S0207,Naatu Naatu,Rahul Sipligunj & Kaala Bhairava,RRR,Folk,Telugu,2022,4.15,992943266,92,2060,Lahari Music
+S0208,Kalaavathi,Sid Sriram,Sarkaru Vaari Paata,Melody,Telugu,2022,3.15,1131355647,84,9633,Saregama
+S0209,Arabic Kuthu,Anirudh Ravichander,Beast,Pop,Tamil,2022,4.66,353557496,76,7314,Sony Music
+S0210,Vaathi Coming,Anirudh Ravichander,Master,Pop,Tamil,2021,3.32,1094318540,85,10218,Sony Music
+S0211,Rowdy Baby,Dhanush & Dhee,Maari 2,Pop,Tamil,2018,4.66,782203786,83,10431,Wunderbar
+S0212,Tum Hi Ho,Arijit Singh,Aashiqui 2,Romantic,Hindi,2013,3.42,1476788368,99,5709,T-Series
+S0213,Apna Bana Le,Arijit Singh,Bhediya,Romantic,Hindi,2022,4.72,1146630343,80,2105,Zee Music
+S0214,Ranjha,B Praak,Shershaah,Romantic,Hindi,2021,4.51,567696200,81,1484,Sony Music
+S0215,Chaleya,Arijit Singh,Jawan,Romantic,Hindi,2023,3.31,112843801,93,4442,T-Series
+S0216,Hukum,Anirudh Ravichander,Jailer,Mass,Tamil,2023,3.98,828271643,92,2735,Sun Pictures
+S0217,Kurchi Madathapetti,Sri Krishna,Guntur Kaaram,Mass,Telugu,2024,3.96,1071357068,75,2540,Aditya Music
+S0218,Fear Song,Anirudh Ravichander,Devara,Mass,Telugu,2024,3.7,801484791,78,10257,T-Series
+S0219,Sooseki,Shreya Ghoshal,Pushpa 2,Romantic,Telugu,2024,4.1,970353726,97,2583,Aditya Music
+S0220,Daavudi,Nakash Aziz,Devara,Dance,Telugu,2024,4.58,558897747,93,11109,T-Series
+S0221,Kesariya,Arijit Singh,Brahmastra,Romantic,Hindi,2022,4.16,941546694,83,7828,Sony Music
+S0222,Srivalli,Sid Sriram,Pushpa: The Rise,Telugu,Telugu,2021,4.66,683161798,83,4316,Aditya Music
+S0223,Oo Antava,Indravathi Chauhan,Pushpa: The Rise,Dance,Telugu,2021,4.06,1275746417,94,7410,Aditya Music
+S0224,Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Romantic,Telugu,2020,4.75,65989214,100,8692,Aditya Music
+S0225,Butta Bomma,Armaan Malik,Ala Vaikunthapurramuloo,Pop,Telugu,2020,4.71,430194762,96,3352,Aditya Music
+S0226,Inkem Inkem,Sid Sriram,Geetha Govindam,Romantic,Telugu,2018,4.56,268663511,99,5841,Aditya Music
+S0227,Naatu Naatu,Rahul Sipligunj & Kaala Bhairava,RRR,Folk,Telugu,2022,4.45,706020206,76,3688,Lahari Music
+S0228,Kalaavathi,Sid Sriram,Sarkaru Vaari Paata,Melody,Telugu,2022,4.76,1242778419,89,2601,Saregama
+S0229,Arabic Kuthu,Anirudh Ravichander,Beast,Pop,Tamil,2022,3.56,1173804120,94,3936,Sony Music
+S0230,Vaathi Coming,Anirudh Ravichander,Master,Pop,Tamil,2021,3.57,1440412185,93,11692,Sony Music
+S0231,Rowdy Baby,Dhanush & Dhee,Maari 2,Pop,Tamil,2018,3.24,881728499,99,1489,Wunderbar
+S0232,Tum Hi Ho,Arijit Singh,Aashiqui 2,Romantic,Hindi,2013,4.53,140621779,83,5627,T-Series
+S0233,Apna Bana Le,Arijit Singh,Bhediya,Romantic,Hindi,2022,4.1,1121827644,78,4929,Zee Music
+S0234,Ranjha,B Praak,Shershaah,Romantic,Hindi,2021,3.33,368443737,83,10141,Sony Music
+S0235,Chaleya,Arijit Singh,Jawan,Romantic,Hindi,2023,3.55,1032886303,92,4119,T-Series
+S0236,Hukum,Anirudh Ravichander,Jailer,Mass,Tamil,2023,3.99,60685261,82,5120,Sun Pictures
+S0237,Kurchi Madathapetti,Sri Krishna,Guntur Kaaram,Mass,Telugu,2024,3.83,443468637,99,10942,Aditya Music
+S0238,Fear Song,Anirudh Ravichander,Devara,Mass,Telugu,2024,4.07,880966785,92,6776,T-Series
+S0239,Sooseki,Shreya Ghoshal,Pushpa 2,Romantic,Telugu,2024,4.48,1124638791,91,9479,Aditya Music
+S0240,Daavudi,Nakash Aziz,Devara,Dance,Telugu,2024,4.32,1041620559,86,6727,T-Series
+S0241,Kesariya,Arijit Singh,Brahmastra,Romantic,Hindi,2022,3.62,735434225,93,2309,Sony Music
+S0242,Srivalli,Sid Sriram,Pushpa: The Rise,Telugu,Telugu,2021,4.64,118896749,75,5360,Aditya Music
+S0243,Oo Antava,Indravathi Chauhan,Pushpa: The Rise,Dance,Telugu,2021,4.53,1495784707,94,9401,Aditya Music
+S0244,Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Romantic,Telugu,2020,4.63,861835056,85,3599,Aditya Music
+S0245,Butta Bomma,Armaan Malik,Ala Vaikunthapurramuloo,Pop,Telugu,2020,4.04,840752664,97,7853,Aditya Music
+S0246,Inkem Inkem,Sid Sriram,Geetha Govindam,Romantic,Telugu,2018,4.0,60935120,97,1958,Aditya Music
+S0247,Naatu Naatu,Rahul Sipligunj & Kaala Bhairava,RRR,Folk,Telugu,2022,3.77,964924381,85,7988,Lahari Music
+S0248,Kalaavathi,Sid Sriram,Sarkaru Vaari Paata,Melody,Telugu,2022,4.28,740476007,97,3278,Saregama
+S0249,Arabic Kuthu,Anirudh Ravichander,Beast,Pop,Tamil,2022,3.8,280048043,94,5464,Sony Music
+S0250,Vaathi Coming,Anirudh Ravichander,Master,Pop,Tamil,2021,4.18,1139463950,77,6719,Sony Music
+S0251,Rowdy Baby,Dhanush & Dhee,Maari 2,Pop,Tamil,2018,3.27,291556381,92,2273,Wunderbar
+S0252,Tum Hi Ho,Arijit Singh,Aashiqui 2,Romantic,Hindi,2013,3.61,506895035,83,8609,T-Series
+S0253,Apna Bana Le,Arijit Singh,Bhediya,Romantic,Hindi,2022,4.37,185858917,88,10239,Zee Music
+S0254,Ranjha,B Praak,Shershaah,Romantic,Hindi,2021,3.19,518745541,86,11579,Sony Music
+S0255,Chaleya,Arijit Singh,Jawan,Romantic,Hindi,2023,4.65,1478442022,89,6859,T-Series
+S0256,Hukum,Anirudh Ravichander,Jailer,Mass,Tamil,2023,3.44,1028192756,86,8203,Sun Pictures
+S0257,Kurchi Madathapetti,Sri Krishna,Guntur Kaaram,Mass,Telugu,2024,3.12,983127521,82,5591,Aditya Music
+S0258,Fear Song,Anirudh Ravichander,Devara,Mass,Telugu,2024,4.36,170085344,94,10334,T-Series
+S0259,Sooseki,Shreya Ghoshal,Pushpa 2,Romantic,Telugu,2024,4.75,433438038,82,1015,Aditya Music
+S0260,Daavudi,Nakash Aziz,Devara,Dance,Telugu,2024,3.21,1232303627,79,6486,T-Series
+S0261,Kesariya,Arijit Singh,Brahmastra,Romantic,Hindi,2022,3.61,1492335141,80,11117,Sony Music
+S0262,Srivalli,Sid Sriram,Pushpa: The Rise,Telugu,Telugu,2021,4.27,1450569879,80,10889,Aditya Music
+S0263,Oo Antava,Indravathi Chauhan,Pushpa: The Rise,Dance,Telugu,2021,4.54,184626872,99,1210,Aditya Music
+S0264,Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Romantic,Telugu,2020,3.64,866987766,89,7899,Aditya Music
+S0265,Butta Bomma,Armaan Malik,Ala Vaikunthapurramuloo,Pop,Telugu,2020,4.34,774085844,100,9654,Aditya Music
+S0266,Inkem Inkem,Sid Sriram,Geetha Govindam,Romantic,Telugu,2018,3.63,259114246,85,9796,Aditya Music
+S0267,Naatu Naatu,Rahul Sipligunj & Kaala Bhairava,RRR,Folk,Telugu,2022,4.73,948162369,88,2570,Lahari Music
+S0268,Kalaavathi,Sid Sriram,Sarkaru Vaari Paata,Melody,Telugu,2022,3.31,113785577,99,6539,Saregama
+S0269,Arabic Kuthu,Anirudh Ravichander,Beast,Pop,Tamil,2022,4.71,1343059326,87,8079,Sony Music
+S0270,Vaathi Coming,Anirudh Ravichander,Master,Pop,Tamil,2021,4.12,1474627253,76,10874,Sony Music
+S0271,Rowdy Baby,Dhanush & Dhee,Maari 2,Pop,Tamil,2018,3.83,1051673801,98,8362,Wunderbar
+S0272,Tum Hi Ho,Arijit Singh,Aashiqui 2,Romantic,Hindi,2013,4.42,1313613573,91,3249,T-Series
+S0273,Apna Bana Le,Arijit Singh,Bhediya,Romantic,Hindi,2022,3.42,484358316,93,10792,Zee Music
+S0274,Ranjha,B Praak,Shershaah,Romantic,Hindi,2021,4.32,1465555717,75,1551,Sony Music
+S0275,Chaleya,Arijit Singh,Jawan,Romantic,Hindi,2023,3.15,797193672,78,11904,T-Series
+S0276,Hukum,Anirudh Ravichander,Jailer,Mass,Tamil,2023,3.17,252426384,76,10628,Sun Pictures
+S0277,Kurchi Madathapetti,Sri Krishna,Guntur Kaaram,Mass,Telugu,2024,4.1,1348043639,77,10083,Aditya Music
+S0278,Fear Song,Anirudh Ravichander,Devara,Mass,Telugu,2024,3.78,279462694,83,4243,T-Series
+S0279,Sooseki,Shreya Ghoshal,Pushpa 2,Romantic,Telugu,2024,4.61,1360316511,93,3560,Aditya Music
+S0280,Daavudi,Nakash Aziz,Devara,Dance,Telugu,2024,3.63,764914928,82,1598,T-Series
+S0281,Kesariya,Arijit Singh,Brahmastra,Romantic,Hindi,2022,4.77,1051869238,79,1381,Sony Music
+S0282,Srivalli,Sid Sriram,Pushpa: The Rise,Telugu,Telugu,2021,3.93,644211343,89,11224,Aditya Music
+S0283,Oo Antava,Indravathi Chauhan,Pushpa: The Rise,Dance,Telugu,2021,3.34,326893277,77,10366,Aditya Music
+S0284,Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Romantic,Telugu,2020,3.42,761816837,98,7547,Aditya Music
+S0285,Butta Bomma,Armaan Malik,Ala Vaikunthapurramuloo,Pop,Telugu,2020,3.66,300402829,96,7248,Aditya Music
+S0286,Inkem Inkem,Sid Sriram,Geetha Govindam,Romantic,Telugu,2018,4.57,519786511,91,1425,Aditya Music
+S0287,Naatu Naatu,Rahul Sipligunj & Kaala Bhairava,RRR,Folk,Telugu,2022,3.45,56672052,77,9129,Lahari Music
+S0288,Kalaavathi,Sid Sriram,Sarkaru Vaari Paata,Melody,Telugu,2022,4.59,211819082,100,11280,Saregama
+S0289,Arabic Kuthu,Anirudh Ravichander,Beast,Pop,Tamil,2022,3.39,1148791729,97,9102,Sony Music
+S0290,Vaathi Coming,Anirudh Ravichander,Master,Pop,Tamil,2021,3.28,1083935626,83,6178,Sony Music
+S0291,Rowdy Baby,Dhanush & Dhee,Maari 2,Pop,Tamil,2018,4.22,789174997,82,7528,Wunderbar
+S0292,Tum Hi Ho,Arijit Singh,Aashiqui 2,Romantic,Hindi,2013,4.73,873451431,99,9574,T-Series
+S0293,Apna Bana Le,Arijit Singh,Bhediya,Romantic,Hindi,2022,4.11,1025128123,79,7043,Zee Music
+S0294,Ranjha,B Praak,Shershaah,Romantic,Hindi,2021,3.6,288455153,75,3709,Sony Music
+S0295,Chaleya,Arijit Singh,Jawan,Romantic,Hindi,2023,3.34,1024616090,81,5258,T-Series
+S0296,Hukum,Anirudh Ravichander,Jailer,Mass,Tamil,2023,3.33,520347215,75,6351,Sun Pictures
+S0297,Kurchi Madathapetti,Sri Krishna,Guntur Kaaram,Mass,Telugu,2024,4.43,251383469,82,3213,Aditya Music
+S0298,Fear Song,Anirudh Ravichander,Devara,Mass,Telugu,2024,4.51,621594648,79,9013,T-Series
+S0299,Sooseki,Shreya Ghoshal,Pushpa 2,Romantic,Telugu,2024,4.04,690783960,94,9291,Aditya Music
+S0300,Daavudi,Nakash Aziz,Devara,Dance,Telugu,2024,3.7,415841391,81,6155,T-Series
