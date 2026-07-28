@@ -95,7 +95,7 @@ The dashboard is fully interactive using Excel Slicers and Pivot Tables.
 
 ### Dashboard
 
-![Dashboard](dashboard(2).png)
+![Dashboard](dashboard (2).png)
 
 ### Artist
 
@@ -103,19 +103,19 @@ The dashboard is fully interactive using Excel Slicers and Pivot Tables.
 
 ### Popularity
 
-![Popularity](Images/Popularity.png)
+![Popularity](popularity.png)
 
 ### Album
 
-![Album](Images/Album.png)
+![Album](album.png)
 
 ### Genre
 
-![Genre](Images/Genre.png)
+![Genre](genre.png)
 
 ### About
 
-![About](Images/About.png)
+![About](about.png)
 
 ---
 
